@@ -1,4 +1,4 @@
-# General Python
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -10,11 +10,6 @@ __pycache__/
 .Python
 build/
 develop-eggs/
-_dist/
-eddist/
-parts/
-sdist/
-var/
 *.egg-info/
 .installed.cfg
 *.egg
@@ -23,16 +18,19 @@ var/
 pip-log.txt
 pip-delete-this-directory.txt
 
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+
 # Unit test / coverage reports
 htmlcov/
 .tox/
 .nox/
 .coverage
 .coverage.*
-,coverage
-,coverage.*
-.noseids
-nosetests.xml
+.nosetests.xml
 coverage.xml
 *.cover
 *.py,cover
@@ -40,28 +38,19 @@ coverage.xml
 .pytest_cache/
 
 # PyInstaller
-#  Usually these files are written by a python script from a template
-#  before PyInstaller builds the exe, so as to inject version info into it.
 *.manifest
 *.spec
-
-# Environments
-.env
-.venv/
-env/
-venv/
-ENV/
-env.bak/
 
 # Jupyter Notebook
 .ipynb_checkpoints
 
-# VS Code
+# IDEs / editors
 .vscode/
-# IDEs
 .idea/
 *.sublime-project
 *.sublime-workspace
+*~
+*.swp
 
 # macOS
 .DS_Store
@@ -70,11 +59,11 @@ env.bak/
 *~
 
 # Docker
-*.log
 Dockerfile
 docker-compose.yml
+*.log
 
-# Logs and temp files
+# Logs and temporary files
 logs/
 *.log
 *.tmp
@@ -84,6 +73,3 @@ logs/
 *.pem
 *.key
 *.crt
-
-# Misc
-*.swp
