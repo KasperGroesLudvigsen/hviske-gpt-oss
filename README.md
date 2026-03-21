@@ -58,9 +58,9 @@ If the underlying model supports language detection, you can query it with a sim
 ### Using `curl`
 
 ```bash
-curl -X POST "http://localhost:8000/transcribe" \
-     -H "Content-Type: multipart/form-data" \
-     -F "file=@/path/to/audio.wav"
+curl -X POST "http://localhost:8888/transcribe" \
+     -H "Accept: application/json" \s
+     -F "audio=@test.wav;type=audio/wav"
 ```
 
 The command returns a JSON payload with the transcribed text.
